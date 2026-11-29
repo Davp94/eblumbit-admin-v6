@@ -9,7 +9,7 @@ declare module 'axios' {
 }
 
 export const apiClient = axios.create({
-    baseURL: 'http://localhost:5071/api',
+    baseURL: import.meta.env.VITE_BASE_URL || 'http://localhost:5071/api',
     timeout: 10000,
     headers: {
         'Content-Type': 'application/json'
