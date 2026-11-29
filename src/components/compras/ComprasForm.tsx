@@ -96,7 +96,7 @@ function ComprasForm({almacenId, loading, error, onSubmit, onCancel}: CompraForm
     <Box sx={{ width: "100%", maxWidth: 1100, mx: "auto" }}>
       <Stack spacing={3}>
         <Box>
-          <Typography variant="h5" component="h2" fontWeight={700}>
+          <Typography variant="h5" component="h2" sx={{ fontWeight: 700 }}>
             Nueva compra
           </Typography>
           <Typography variant="body2" color="text.secondary">
@@ -119,7 +119,7 @@ function ComprasForm({almacenId, loading, error, onSubmit, onCancel}: CompraForm
             )}
             <Paper variant="outlined" sx={{ p: { xs: 2, sm: 3 }, borderRadius: 3 }}>
               <Stack spacing={2.5}>
-                <Typography variant="h6" component="h3" fontWeight={600}>
+                <Typography variant="h6" component="h3" sx={{ fontWeight: 600 }}>
                   Información de la compra
                 </Typography>
                 <Autocomplete
@@ -191,11 +191,10 @@ function ComprasForm({almacenId, loading, error, onSubmit, onCancel}: CompraForm
                 <Stack
                   direction={{ xs: "column", sm: "row" }}
                   spacing={1.5}
-                  alignItems={{ xs: "stretch", sm: "center" }}
-                  justifyContent="space-between"
+                  sx={{ alignItems: { xs: "stretch", sm: "center" }, justifyContent: "space-between" }}
                 >
                   <Box>
-                    <Typography variant="h6" component="h3" fontWeight={600}>
+                    <Typography variant="h6" component="h3" sx={{ fontWeight: 600 }}>
                       Productos de la compra
                     </Typography>
                     <Typography variant="body2" color="text.secondary">
@@ -249,7 +248,7 @@ function ComprasForm({almacenId, loading, error, onSubmit, onCancel}: CompraForm
             <Stack
               direction={{ xs: "column-reverse", sm: "row" }}
               spacing={1.5}
-              justifyContent="flex-end"
+              sx={{ justifyContent: "flex-end" }}
             >
               <Button onClick={onCancel} disabled={loading}>
                 Cancelar

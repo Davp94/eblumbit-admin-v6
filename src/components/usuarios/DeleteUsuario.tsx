@@ -10,7 +10,7 @@ interface DeleteUsuarioProps {
     onConfirm: () => void;
 }
 function DeleteUsuario({
-    open, usuario, loading, error, onClose, onConfirm
+    open, usuario, loading, onClose, onConfirm
 }: DeleteUsuarioProps) {
     return (
         <Dialog

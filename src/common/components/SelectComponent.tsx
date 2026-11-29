@@ -1,14 +1,13 @@
-import { FormControl, InputLabel, MenuItem, Select, TextField, type TextFieldVariants } from "@mui/material";
+import { FormControl, InputLabel, MenuItem, Select } from "@mui/material";
 import { Controller, type RegisterOptions } from "react-hook-form";
 
 interface SelectComponentProps {
   label: string;
-  placeholder?: string;
   control: any;
   name: string;
   rules?: RegisterOptions | null;
   labelId: string;
-  options: any;
+  options: any[];
   optionValue: string | null;
   optionLabel: string;
   multiple: boolean;
@@ -18,7 +17,6 @@ function SelectComponent({
   control,
   rules,
   label,
-  placeholder,
   labelId,
   options,
   optionValue,
@@ -44,11 +42,14 @@ function SelectComponent({
               field.onChange(event.target.value);
             }}
             >
-                {options.map(option => (
-                  <MenuItem key={option} value={optionValue ? option[optionValue]: option}>
-                    {option[optionLabel]}
+                {options.map((option: any) => {
+                  const value = optionValue ? option[optionValue] : option;
+                  return (
+                  <MenuItem key={String(value)} value={value}>
+                    {String(option[optionLabel])}
                   </MenuItem>
-                ))}
+                  );
+                })}
             </Select>
           </FormControl>
         )}

@@ -91,13 +91,13 @@ function ComprasDetailDialog({ compraId, onClose }: ComprasDetailDialogProps) {
                                                 <TableRow key={item.id}>
                                                     <TableCell>
                                                         {item.productoNombre}
-                                                        <Typography variant="caption" display="block" color="text.secondary">
+                                                        <Typography variant="caption" sx={{ display: "block" }} color="text.secondary">
                                                             ID: {item.productoId}
                                                         </Typography>
                                                     </TableCell>
                                                     <TableCell>
                                                         {item.almacenNombre}
-                                                        <Typography variant="caption" display="block" color="text.secondary">
+                                                        <Typography variant="caption" sx={{ display: "block" }} color="text.secondary">
                                                             ID: {item.almacenId}
                                                         </Typography>
                                                     </TableCell>

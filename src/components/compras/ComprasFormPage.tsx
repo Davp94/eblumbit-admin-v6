@@ -83,21 +83,20 @@ function ComprasFormPage() {
                         <Stack
                             direction={{ xs: "column", sm: "row" }}
                             spacing={2}
-                            alignItems={{ xs: "flex-start", sm: "center" }}
-                            justifyContent="space-between"
+                            sx={{ alignItems: { xs: "flex-start", sm: "center" }, justifyContent: "space-between" }}
                         >
                             <Box>
                                 <Typography variant="overline" sx={{ opacity: 0.8, letterSpacing: 1.2 }}>
                                     COMPRAS
                                 </Typography>
-                                <Typography variant="h4" component="h1" fontWeight={700}>
+                                <Typography variant="h4" component="h1" sx={{ fontWeight: 700 }}>
                                     Registrar compra
                                 </Typography>
                                 <Typography variant="body1" sx={{ mt: 0.5, opacity: 0.9 }}>
                                     Registra al proveedor y los productos que ingresan al almacén.
                                 </Typography>
                             </Box>
-                            <Stack spacing={0.75} alignItems={{ xs: "flex-start", sm: "flex-end" }}>
+                            <Stack spacing={0.75} sx={{ alignItems: { xs: "flex-start", sm: "flex-end" } }}>
                                 <Typography variant="caption" sx={{ opacity: 0.8 }}>
                                     ALMACÉN DE DESTINO
                                 </Typography>

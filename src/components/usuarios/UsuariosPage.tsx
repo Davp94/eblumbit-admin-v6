@@ -8,7 +8,7 @@ import UsuariosForm from "./UsuariosForm";
 import UsuariosDetail from "./UsuariosDetail";
 import DeleteUsuario from "./DeleteUsuario";
 function UsuariosPage() {
-  const { data, isLoading, isError, error, refetch } = useUsuarios();
+  const { data, isLoading, error, refetch } = useUsuarios();
   const createMutation = useCreateUsuario();
   const updateMutation = useUpdateUsuario();
   const deleteMutation = useDeleteUsuario();

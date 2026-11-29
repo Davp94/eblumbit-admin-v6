@@ -39,7 +39,7 @@ function UsuariosForm ({
             rolIds: []
         },
     });
-    const { data, error: errorHook, isLoading } = useRoles();
+    const { data } = useRoles();
 
     useEffect(() => {
         reset({
@@ -107,7 +107,7 @@ function UsuariosForm ({
                                         control={control}
                                         name="rolIds"
                                         label="Roles"
-                                        options={data}
+                                        options={data ?? []}
                                         optionLabel="nombre"
                                         optionValue="id"
                                         multiple={true}

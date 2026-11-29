@@ -34,7 +34,7 @@ function InventoryProductosForm({open, almacen, loading, error, onClose, onSubmi
             sx={{ "& .MuiDialog-paper": { borderRadius: 3 } }}
         >
             <DialogTitle sx={{ pb: 1 }}>
-                <Typography component="h2" variant="h6" fontWeight={700}>
+                <Typography component="h2" variant="h6" sx={{ fontWeight: 700 }}>
                     Agregar producto al almacén
                 </Typography>
                 <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
@@ -54,7 +54,7 @@ function InventoryProductosForm({open, almacen, loading, error, onClose, onSubmi
                                 bgcolor: 'action.hover'
                             }}
                         >
-                            <Typography variant="subtitle2" fontWeight={700} sx={{ mb: 1.5 }}>
+                            <Typography variant="subtitle2" sx={{ mb: 1.5, fontWeight: 700 }}>
                                 Almacén seleccionado
                             </Typography>
                             <Box
@@ -66,15 +66,15 @@ function InventoryProductosForm({open, almacen, loading, error, onClose, onSubmi
                             >
                                 <Box sx={{ minWidth: 0 }}>
                                     <Typography variant="caption" color="text.secondary">Nombre</Typography>
-                                    <Typography variant="body2" fontWeight={600}>{almacen.nombre}</Typography>
+                                    <Typography variant="body2" sx={{ fontWeight: 600 }}>{almacen.nombre}</Typography>
                                 </Box>
                                 <Box sx={{ minWidth: 0 }}>
                                     <Typography variant="caption" color="text.secondary">Código</Typography>
-                                    <Typography variant="body2" fontWeight={600}>{almacen.codigo}</Typography>
+                                    <Typography variant="body2" sx={{ fontWeight: 600 }}>{almacen.codigo}</Typography>
                                 </Box>
                                 <Box sx={{ minWidth: 0 }}>
                                     <Typography variant="caption" color="text.secondary">Sucursal</Typography>
-                                    <Typography variant="body2" fontWeight={600}>{almacen.sucursalNombre}</Typography>
+                                    <Typography variant="body2" sx={{ fontWeight: 600 }}>{almacen.sucursalNombre}</Typography>
                                 </Box>
                                 {almacen.descripcion && (
                                     <Box sx={{ minWidth: 0, gridColumn: { xs: 'auto', sm: '1 / -1' } }}>

@@ -1,16 +1,15 @@
-import { useState } from "react";
+interface InventoryDetailProps {
+    product: {
+        img: string;
+        descripcion: string;
+        nombre: string;
+    };
+}
 
-function InventoryDetail ({product}) {
-    //BUSINESS LOGIC
-    const [productName, setProductName] = useState('Laptop Dell');
-    const productImage: string = 'https://google.com/dsadkasd';
-    const productDescription: string = 'dsadsadsadsadsad sadsadsadsad';
-    const productPrecing: number = 13212; 
-    const products: any[] = [];
-
+function InventoryDetail({ product }: InventoryDetailProps) {
     const addInventory = () => {
         console.log('ADD INVENTORY CLICKED')
-    }
+    };
 
     //USER INTERFACE 
     return (

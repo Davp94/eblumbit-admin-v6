@@ -32,8 +32,8 @@ function CompraDetalleRow({almacenId, value, canRemove, onChange, onRemove}: Com
             sx={{ p: { xs: 2, sm: 2.5 }, borderRadius: 2.5, bgcolor: "background.default" }}
         >
             <Stack spacing={2}>
-                <Stack direction="row" alignItems="center" justifyContent="space-between">
-                    <Typography variant="subtitle1" fontWeight={600}>
+                <Stack direction="row" sx={{ alignItems: "center", justifyContent: "space-between" }}>
+                    <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
                         Producto
                     </Typography>
                     <Tooltip title={canRemove ? "Eliminar producto" : "Debe haber al menos un producto"}>
@@ -95,7 +95,7 @@ function CompraDetalleRow({almacenId, value, canRemove, onChange, onRemove}: Com
                         required
                         value={value.cantidad}
                         onChange={(event) => onChange({cantidad: event.target.value})}
-                        inputProps={{ min: 0 }}
+                        slotProps={{ htmlInput: { min: 0 } }}
                     />
                     <TextField
                         fullWidth
@@ -104,7 +104,7 @@ function CompraDetalleRow({almacenId, value, canRemove, onChange, onRemove}: Com
                         required
                         value={value.precioUnitarioCompra}
                         onChange={(event) => onChange({precioUnitarioCompra: event.target.value})}
-                        inputProps={{ min: 0, step: "any" }}
+                        slotProps={{ htmlInput: { min: 0, step: "any" } }}
                     />
                     <TextField
                         fullWidth
